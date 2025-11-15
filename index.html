@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Astra — Where Research Begins</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-content">
+        <a class="logo" href="#">Astra</a>
+        <nav class="nav" id="primaryNav" aria-label="Main navigation">
+          <a href="#features">Features</a>
+          <a href="#personas">For students & faculty</a>
+        </nav>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Toggle navigation"
+          aria-controls="primaryNav"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false">
+          <span class="icon" aria-hidden="true">🌙</span>
+          <span class="label">Dark</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="top">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Astra — Where Research Begins</p>
+            <h1>Turn curiosity into contribution.</h1>
+            <p class="lead">
+              Astra accelerates the journey from curious student to confident researcher with
+              AI-powered onboarding and outreach.
+            </p>
+            <div class="hero-actions">
+              <a class="btn ghost" href="#features">Explore features</a>
+            </div>
+            <dl class="value-props">
+              <div>
+                <dt>5-minute briefs</dt>
+                <dd>Instantly understand any lab, professor, or paper.</dd>
+              </div>
+              <div>
+                <dt>Tailored outreach</dt>
+                <dd>Send polished, relevant cold emails with confidence.</dd>
+              </div>
+              <div>
+                <dt>Skill insights</dt>
+                <dd>Understand your strengths and plan your learning path.</dd>
+              </div>
+            </dl>
+          </div>
+          <aside class="hero-card" aria-label="Live onboarding preview">
+            <h2>Research Onboarding Snapshot</h2>
+            <div class="card-body">
+              <p class="card-title">Professor Elena Park — Human-Robot Collaboration Lab</p>
+              <ul>
+                <li><strong>Methods:</strong> Bayesian modeling, real-time teleoperation</li>
+                <li><strong>Datasets:</strong> ROSbag motion capture, ETH Zurich HRC set</li>
+                <li><strong>Focus:</strong> Trust calibration, industrial cobot safety</li>
+              </ul>
+              <p class="card-footer">
+                Recommended next step: Review "Adaptive Shared Autonomy" (Park et al., ICRA 2023)
+              </p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" id="features">
+        <div class="container">
+          <h2 class="section-title">Key Features</h2>
+          <div class="feature-grid">
+            <article class="feature">
+              <h3>Instant research onboarding</h3>
+              <p>
+                <a href="instant-onboarding.html">
+                  Generate dual-layer briefs—beginner and advanced—that capture terminology,
+                  methodologies, tooling, and prerequisite knowledge tailored to the student’s
+                  background.
+                </a>
+              </p>
+            </article>
+            <article class="feature">
+              <h3>Competent, customized outreach</h3>
+              <p>
+                <a href="outreach.html">
+                  Draft personalized emails and research-readiness profiles that align student
+                  interests and skills with the specific trajectory of a professor’s lab.
+                </a>
+              </p>
+            </article>
+            <article class="feature">
+              <h3>Research skill development</h3>
+              <p>
+                <a href="skill-development.html">
+                  Deliver curated learning paths linking seminal papers, tutorials, datasets, and
+                  starter projects so students ramp up faster—plus upload your resume to pinpoint
+                  skill gaps and new learning targets.
+                </a>
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="personas">
+        <div class="container personas">
+          <h2 class="section-title">Built for students and faculty alike</h2>
+          <div class="persona-grid">
+            <article class="persona">
+              <h3>For students</h3>
+              <ul>
+                <li>Clarify where to start in any research area with tailored learning paths.</li>
+                <li>Sound informed in every cold email using adaptive tone and evidence.</li>
+                <li>Track your progress with milestone checklists and saved briefs.</li>
+              </ul>
+            </article>
+            <article class="persona">
+              <h3>For faculty & labs</h3>
+              <ul>
+                <li>Receive concise digests of relevant publications and grant movements.</li>
+                <li>Discover cross-campus collaborators and complementary expertise.</li>
+                <li>Onboard new students faster with automatically generated ramp-up kits.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="logo" href="#top">Astra</a>
+          <p class="footnote">Where research begins and curiosity thrives.</p>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#personas">Students & faculty</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Connect</h3>
+          <ul>
+            <li><a href="mailto:hello@astra.app">hello@astra.app</a></li>
+            <li><a href="https://www.linkedin.com" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://twitter.com" rel="noopener">X (Twitter)</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-bottom">© <span id="year"></span> Astra. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
